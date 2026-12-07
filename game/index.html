@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stadium Kick — Pelita FC vs Ombak United</title>
+<meta name="description" content="Stadium Kick: an original 5-a-side football game. Pass, press and shoot as Pelita FC against Ombak United — first to 5 goals, or the best of 2 minutes, takes the match.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0f141d; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Stadium Kick: a 5-a-side football game. Pelita FC versus Ombak United. Move with WASD or arrow keys, J to pass, K to shoot, Shift to sprint."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
